@@ -1,12 +1,12 @@
 {
  "benchmark": "^GSPC",
- "generated_at": "2026-11-11 16:36 +07",
+ "generated_at": "2026-11-19 22:02 +07",
  "source": "Yahoo Finance (yfinance)",
  "timeframes": {
   "W": {
    "label": "Weekly",
    "period": 10,
-   "as_of": "2026-11-13",
+   "as_of": "2026-11-20",
    "assets": [
     {
      "name": "S&P 500",
@@ -23,170 +23,190 @@
      "ticker": "^IXIC",
      "cls": "Developed",
      "proxy": false,
-     "x": 98.994,
-     "y": 99.266,
+     "x": 99.004,
+     "y": 99.412,
      "quadrant": "Lagging",
-     "perf4w": -2.3
+     "perf4w": -1.12
     },
     {
      "name": "Euro Stoxx 50",
      "ticker": "^STOXX50E",
      "cls": "Developed",
      "proxy": false,
-     "x": 100.055,
-     "y": 100.733,
+     "x": 100.258,
+     "y": 100.772,
      "quadrant": "Leading",
-     "perf4w": 4.5
+     "perf4w": 4.82
     },
     {
      "name": "Nikkei 225",
      "ticker": "^N225",
      "cls": "Developed",
      "proxy": false,
-     "x": 97.765,
-     "y": 98.716,
+     "x": 97.485,
+     "y": 98.73,
      "quadrant": "Lagging",
-     "perf4w": -4.43
+     "perf4w": -2.6
     },
     {
      "name": "KOSPI",
      "ticker": "^KS11",
      "cls": "Developed",
      "proxy": false,
-     "x": 91.548,
-     "y": 96.765,
+     "x": 90.972,
+     "y": 96.878,
      "quadrant": "Lagging",
-     "perf4w": -3.36
+     "perf4w": -5.45
     },
     {
      "name": "Hang Seng",
      "ticker": "^HSI",
      "cls": "Developed",
      "proxy": false,
-     "x": 99.085,
-     "y": 100.958,
+     "x": 98.477,
+     "y": 100.353,
      "quadrant": "Improving",
-     "perf4w": 2.34
+     "perf4w": 2.16
     },
     {
      "name": "TAIEX",
      "ticker": "^TWII",
      "cls": "Emerging",
      "proxy": false,
-     "x": 99.095,
-     "y": 98.062,
+     "x": 97.215,
+     "y": 96.91,
      "quadrant": "Lagging",
-     "perf4w": -4.25
+     "perf4w": -13.29
     },
     {
      "name": "SET Index",
      "ticker": "THD",
      "cls": "Emerging",
      "proxy": true,
-     "x": 98.147,
-     "y": 99.244,
+     "x": 98.101,
+     "y": 99.345,
      "quadrant": "Lagging",
-     "perf4w": -3.98
+     "perf4w": -3.16
     },
     {
      "name": "Shanghai Composite",
      "ticker": "000001.SS",
      "cls": "Emerging",
      "proxy": false,
-     "x": 97.938,
-     "y": 100.391,
+     "x": 97.886,
+     "y": 100.317,
      "quadrant": "Improving",
-     "perf4w": 0.85
+     "perf4w": 0.19
     },
     {
      "name": "BSE Sensex",
      "ticker": "^BSESN",
      "cls": "Emerging",
      "proxy": false,
-     "x": 101.726,
-     "y": 102.934,
+     "x": 102.982,
+     "y": 103.432,
      "quadrant": "Leading",
-     "perf4w": 11.16
+     "perf4w": 16.79
     },
     {
      "name": "VN-Index",
      "ticker": "VNM",
      "cls": "Emerging",
      "proxy": true,
-     "x": 99.064,
-     "y": 101.305,
+     "x": 99.027,
+     "y": 101.072,
      "quadrant": "Improving",
-     "perf4w": 5.88
+     "perf4w": -0.19
     },
     {
      "name": "DXY",
      "ticker": "DX-Y.NYB",
      "cls": "FX",
      "proxy": false,
-     "x": 101.078,
-     "y": 101.262,
+     "x": 101.663,
+     "y": 101.498,
      "quadrant": "Leading",
-     "perf4w": 2.42
+     "perf4w": 5.16
     },
     {
      "name": "Gold",
      "ticker": "GC=F",
      "cls": "Commodities",
      "proxy": false,
-     "x": 97.69,
-     "y": 100.153,
-     "quadrant": "Improving",
-     "perf4w": -1.14
+     "x": 96.46,
+     "y": 99.198,
+     "quadrant": "Lagging",
+     "perf4w": -4.22
     },
     {
      "name": "Silver",
      "ticker": "SI=F",
      "cls": "Commodities",
      "proxy": false,
-     "x": 93.049,
-     "y": 98.519,
+     "x": 90.856,
+     "y": 97.042,
      "quadrant": "Lagging",
-     "perf4w": -5.29
+     "perf4w": -12.44
+    },
+    {
+     "name": "WTI Crude",
+     "ticker": "CL=F",
+     "cls": "Commodities",
+     "proxy": false,
+     "x": 100.745,
+     "y": 98.418,
+     "quadrant": "Weakening",
+     "perf4w": -15.58
     },
     {
      "name": "Brent Crude",
      "ticker": "BZ=F",
      "cls": "Commodities",
      "proxy": false,
-     "x": 102.857,
-     "y": 99.118,
+     "x": 101.231,
+     "y": 97.93,
      "quadrant": "Weakening",
-     "perf4w": -13.9
+     "perf4w": -19.08
     },
     {
      "name": "BTC",
      "ticker": "BTC-USD",
      "cls": "Crypto",
      "proxy": false,
-     "x": 101.687,
-     "y": 98.944,
-     "quadrant": "Weakening",
-     "perf4w": -7.99
+     "x": 98.29,
+     "y": 96.56,
+     "quadrant": "Lagging",
+     "perf4w": -18.26
+    },
+    {
+     "name": "ETH",
+     "ticker": "ETH-USD",
+     "cls": "Crypto",
+     "proxy": false,
+     "x": 96.417,
+     "y": 94.626,
+     "quadrant": "Lagging",
+     "perf4w": -21.11
     },
     {
      "name": "SOL",
      "ticker": "SOL-USD",
      "cls": "Crypto",
      "proxy": false,
-     "x": 99.796,
-     "y": 95.622,
+     "x": 96.149,
+     "y": 93.58,
      "quadrant": "Lagging",
-     "perf4w": -18.64
+     "perf4w": -23.65
     },
     {
      "name": "XRP",
      "ticker": "XRP-USD",
      "cls": "Crypto",
      "proxy": false,
-     "x": 96.909,
-     "y": 96.662,
+     "x": 94.123,
+     "y": 95.029,
      "quadrant": "Lagging",
-     "perf4w": -17.65
+     "perf4w": -20.32
     }
    ],
    "skipped": [
@@ -194,20 +214,6 @@
      "name": "MAI Index",
      "tickers_tried": [
       "^MAI.BK"
-     ],
-     "reason": "no/insufficient Yahoo Finance data"
-    },
-    {
-     "name": "WTI Crude",
-     "tickers_tried": [
-      "CL=F"
-     ],
-     "reason": "no/insufficient Yahoo Finance data"
-    },
-    {
-     "name": "ETH",
-     "tickers_tried": [
-      "ETH-USD"
      ],
      "reason": "no/insufficient Yahoo Finance data"
     }
@@ -216,7 +222,7 @@
   "D": {
    "label": "Daily",
    "period": 50,
-   "as_of": "2026-11-11",
+   "as_of": "2026-11-19",
    "assets": [
     {
      "name": "S&P 500",
@@ -233,170 +239,190 @@
      "ticker": "^IXIC",
      "cls": "Developed",
      "proxy": false,
-     "x": 99.154,
-     "y": 99.198,
+     "x": 98.881,
+     "y": 99.135,
      "quadrant": "Lagging",
-     "perf4w": -3.53
+     "perf4w": -0.81
     },
     {
      "name": "Euro Stoxx 50",
      "ticker": "^STOXX50E",
      "cls": "Developed",
      "proxy": false,
-     "x": 99.484,
-     "y": 100.396,
-     "quadrant": "Improving",
-     "perf4w": 5.48
+     "x": 100.176,
+     "y": 100.911,
+     "quadrant": "Leading",
+     "perf4w": 5.01
     },
     {
      "name": "Nikkei 225",
      "ticker": "^N225",
      "cls": "Developed",
      "proxy": false,
-     "x": 97.951,
-     "y": 98.533,
+     "x": 97.525,
+     "y": 98.477,
      "quadrant": "Lagging",
-     "perf4w": -7.02
+     "perf4w": -2.42
     },
     {
      "name": "KOSPI",
      "ticker": "^KS11",
      "cls": "Developed",
      "proxy": false,
-     "x": 91.64,
-     "y": 96.157,
+     "x": 90.827,
+     "y": 96.208,
      "quadrant": "Lagging",
-     "perf4w": -7.98
+     "perf4w": -4.68
     },
     {
      "name": "Hang Seng",
      "ticker": "^HSI",
      "cls": "Developed",
      "proxy": false,
-     "x": 98.182,
-     "y": 100.566,
+     "x": 98.457,
+     "y": 100.69,
      "quadrant": "Improving",
-     "perf4w": 2.57
+     "perf4w": 3.35
     },
     {
      "name": "TAIEX",
      "ticker": "^TWII",
      "cls": "Emerging",
      "proxy": false,
-     "x": 99.344,
-     "y": 97.644,
+     "x": 97.974,
+     "y": 96.933,
      "quadrant": "Lagging",
-     "perf4w": -6.42
+     "perf4w": -12.79
     },
     {
      "name": "SET Index",
      "ticker": "THD",
      "cls": "Emerging",
      "proxy": true,
-     "x": 98.087,
-     "y": 99.113,
+     "x": 98.019,
+     "y": 99.25,
      "quadrant": "Lagging",
-     "perf4w": -2.35
+     "perf4w": -2.51
     },
     {
      "name": "Shanghai Composite",
      "ticker": "000001.SS",
      "cls": "Emerging",
      "proxy": false,
-     "x": 97.239,
-     "y": 100.115,
+     "x": 97.504,
+     "y": 100.341,
      "quadrant": "Improving",
-     "perf4w": 0.27
+     "perf4w": 1.55
     },
     {
      "name": "BSE Sensex",
      "ticker": "^BSESN",
      "cls": "Emerging",
      "proxy": false,
-     "x": 100.401,
-     "y": 102.65,
+     "x": 102.432,
+     "y": 103.873,
      "quadrant": "Leading",
-     "perf4w": 14.85
+     "perf4w": 17.09
     },
     {
      "name": "VN-Index",
      "ticker": "VNM",
      "cls": "Emerging",
      "proxy": true,
-     "x": 98.191,
-     "y": 101.088,
+     "x": 98.749,
+     "y": 101.357,
      "quadrant": "Improving",
-     "perf4w": 7.02
+     "perf4w": 0.82
     },
     {
      "name": "DXY",
      "ticker": "DX-Y.NYB",
      "cls": "FX",
      "proxy": false,
-     "x": 100.614,
-     "y": 101.271,
+     "x": 101.396,
+     "y": 101.695,
      "quadrant": "Leading",
-     "perf4w": 2.48
+     "perf4w": 5.86
     },
     {
      "name": "Gold",
      "ticker": "GC=F",
      "cls": "Commodities",
      "proxy": false,
-     "x": 97.265,
-     "y": 99.953,
+     "x": 96.702,
+     "y": 99.47,
      "quadrant": "Lagging",
-     "perf4w": 1.35
+     "perf4w": -4.91
     },
     {
      "name": "Silver",
      "ticker": "SI=F",
      "cls": "Commodities",
      "proxy": false,
-     "x": 92.369,
-     "y": 97.823,
+     "x": 90.922,
+     "y": 96.934,
      "quadrant": "Lagging",
-     "perf4w": -2.12
+     "perf4w": -13.56
+    },
+    {
+     "name": "WTI Crude",
+     "ticker": "CL=F",
+     "cls": "Commodities",
+     "proxy": false,
+     "x": 101.082,
+     "y": 98.799,
+     "quadrant": "Weakening",
+     "perf4w": -11.97
     },
     {
      "name": "Brent Crude",
      "ticker": "BZ=F",
      "cls": "Commodities",
      "proxy": false,
-     "x": 103.735,
-     "y": 100.074,
-     "quadrant": "Leading",
-     "perf4w": -10.13
+     "x": 101.745,
+     "y": 98.389,
+     "quadrant": "Weakening",
+     "perf4w": -16.14
     },
     {
      "name": "BTC",
      "ticker": "BTC-USD",
      "cls": "Crypto",
      "proxy": false,
-     "x": 102.742,
-     "y": 99.458,
-     "quadrant": "Weakening",
-     "perf4w": -7.3
+     "x": 99.534,
+     "y": 96.845,
+     "quadrant": "Lagging",
+     "perf4w": -17.99
+    },
+    {
+     "name": "ETH",
+     "ticker": "ETH-USD",
+     "cls": "Crypto",
+     "proxy": false,
+     "x": 97.558,
+     "y": 94.503,
+     "quadrant": "Lagging",
+     "perf4w": -20.68
     },
     {
      "name": "SOL",
      "ticker": "SOL-USD",
      "cls": "Crypto",
      "proxy": false,
-     "x": 101.789,
-     "y": 96.195,
-     "quadrant": "Weakening",
-     "perf4w": -17.71
+     "x": 97.334,
+     "y": 93.266,
+     "quadrant": "Lagging",
+     "perf4w": -23.69
     },
     {
      "name": "XRP",
      "ticker": "XRP-USD",
      "cls": "Crypto",
      "proxy": false,
-     "x": 98.699,
-     "y": 97.514,
+     "x": 94.894,
+     "y": 94.746,
      "quadrant": "Lagging",
-     "perf4w": -18.09
+     "perf4w": -20.62
     }
    ],
    "skipped": [
@@ -404,20 +430,6 @@
      "name": "MAI Index",
      "tickers_tried": [
       "^MAI.BK"
-     ],
-     "reason": "no/insufficient Yahoo Finance data"
-    },
-    {
-     "name": "WTI Crude",
-     "tickers_tried": [
-      "CL=F"
-     ],
-     "reason": "no/insufficient Yahoo Finance data"
-    },
-    {
-     "name": "ETH",
-     "tickers_tried": [
-      "ETH-USD"
      ],
      "reason": "no/insufficient Yahoo Finance data"
     }
